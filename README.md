@@ -1,5 +1,7 @@
 # Flood exposure screening: Sangotedo–Ogombo, Lagos
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24678674.svg)](https://doi.org/10.5281/zenodo.24678674)
+
 Albert Atta Asikpo · Phase 1 (desk analysis), November 2026 · Google Earth Engine, Sentinel-1, Random Forest, Python
 
 ## Question
