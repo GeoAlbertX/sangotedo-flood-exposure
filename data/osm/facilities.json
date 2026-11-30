@@ -1,0 +1,222 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-11-30T08:40:38Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 8813093194,
+  "lat": 6.4627777,
+  "lon": 3.5852178,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Eti-Osa"
+  }
+},
+{
+  "type": "node",
+  "id": 8813139036,
+  "lat": 6.4674367,
+  "lon": 3.5850593,
+  "tags": {
+    "amenity": "pharmacy",
+    "name": "Pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 11121934209,
+  "lat": 6.4704887,
+  "lon": 3.6291538,
+  "tags": {
+    "amenity": "school",
+    "name": "Christ The Rock Of Ages International School"
+  }
+},
+{
+  "type": "node",
+  "id": 11121934213,
+  "lat": 6.4731522,
+  "lon": 3.6295577,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "mobile": "+2348077509043",
+    "name": "Safeway hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 11121934218,
+  "lat": 6.4717470,
+  "lon": 3.6285601,
+  "tags": {
+    "amenity": "school",
+    "name": "Crane College"
+  }
+},
+{
+  "type": "node",
+  "id": 11121934219,
+  "lat": 6.4704322,
+  "lon": 3.6283485,
+  "tags": {
+    "amenity": "school",
+    "name": "Crane Schools"
+  }
+},
+{
+  "type": "node",
+  "id": 11121934221,
+  "lat": 6.4736067,
+  "lon": 3.6309711,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "mobile": "+2349033365818",
+    "name": "Caremax Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 11121946405,
+  "lat": 6.4722606,
+  "lon": 3.6325043,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Sangotedo Primary Health Care Center"
+  }
+},
+{
+  "type": "node",
+  "id": 12762754076,
+  "lat": 6.4756540,
+  "lon": 3.5865415,
+  "tags": {
+    "addr:city": "Eti-Osa, Lekki",
+    "addr:housenumber": "669",
+    "addr:postcode": "101245",
+    "addr:street": "HFP Eastline Shopping Complex, Block A4,",
+    "amenity": "prep_school",
+    "contact:facebook": "https://web.facebook.com/profile.php?id=61573943901194",
+    "email": "lightleadachieversacademy@gmail.com",
+    "name": "Lightlead Achievers Academy",
+    "opening_hours": "Mo-Sa 08:00-18:00",
+    "operator": "Oluwaseun Akinye",
+    "phone": "+2348126680011"
+  }
+},
+{
+  "type": "way",
+  "id": 539288411,
+  "center": {
+    "lat": 6.4660267,
+    "lon": 3.5881247
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Greater Scholars International School"
+  }
+},
+{
+  "type": "way",
+  "id": 539288427,
+  "center": {
+    "lat": 6.4722337,
+    "lon": 3.6034181
+  },
+  "tags": {
+    "addr:city": "Lagos",
+    "addr:street": "Lekki-Epe Expressway",
+    "amenity": "college",
+    "name": "Lagos Business School",
+    "phone": "+234 8025014623",
+    "website": "https://www.lbs.edu.ng/"
+  }
+},
+{
+  "type": "way",
+  "id": 785246549,
+  "center": {
+    "lat": 6.5106850,
+    "lon": 3.6097173
+  },
+  "tags": {
+    "addr:city": "Lagos",
+    "addr:street": "Badore Road",
+    "amenity": "school",
+    "name": "Model College Badore",
+    "wikidata": "Q24887107",
+    "wikipedia": "en:Lagos State Model College Badore"
+  }
+},
+{
+  "type": "way",
+  "id": 785246570,
+  "center": {
+    "lat": 6.5094027,
+    "lon": 3.6114970
+  },
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Primary Health Center, Badore"
+  }
+},
+{
+  "type": "way",
+  "id": 785331093,
+  "center": {
+    "lat": 6.4729522,
+    "lon": 3.6359436
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 793851327,
+  "center": {
+    "lat": 6.4509343,
+    "lon": 3.6130015
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 961289126,
+  "center": {
+    "lat": 6.4710031,
+    "lon": 3.6490324
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic",
+    "name": "Dalet Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 974075747,
+  "center": {
+    "lat": 6.4565573,
+    "lon": 3.6518071
+  },
+  "tags": {
+    "amenity": "school",
+    "grades": "1-7",
+    "name": "Accolade House Montessori School"
+  }
+}
+
+  ]
+}

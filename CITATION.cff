@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Flood exposure screening for Sangotedo–Ogombo, Lagos: Sentinel-1 flood frequency, Random Forest susceptibility and exposure of buildings, people, roads and facilities"
+authors:
+  - family-names: Asikpo
+    given-names: Albert Atta
+    orcid: "https://orcid.org/0009-0004-0541-1076"
+version: 1.0.0
+date-released: 2026-11-30
+license: MIT
+repository-code: "https://github.com/GeoAlbertX/sangotedo-flood-exposure"
+abstract: >-
+  Desk-based flood exposure screening of a 56 km2 area around Sangotedo and
+  Ogombo on the Lekki-Ajah corridor, Lagos, Nigeria. Sentinel-1 radar after
+  seven heavy-rain events (2017-2024) gives a flood-frequency map; a Random
+  Forest trained on repeatedly flooded pixels with terrain and drainage
+  predictors (spatial cross-validation accuracy 0.85, kappa 0.44) maps flood
+  susceptibility; and Google Open Buildings, GHSL population and OpenStreetMap
+  roads and facilities are counted by susceptibility class.
+keywords:
+  - urban flooding
+  - flood susceptibility
+  - Sentinel-1
+  - Random Forest
+  - exposure
+  - Google Earth Engine
+  - Lagos
+  - Nigeria
