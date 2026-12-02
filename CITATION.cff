@@ -3,7 +3,7 @@ message: "If you use this work, please cite it as below."
 title: "Flood exposure screening for Sangotedo–Ogombo, Lagos: Sentinel-1 flood frequency, Random Forest susceptibility and exposure of buildings, people, roads and facilities"
 authors:
   - family-names: Asikpo
-    given-names: Albert Atta
+    given-names: A. Albert
     orcid: "https://orcid.org/0009-0004-0541-1076"
 version: 1.0.0
 date-released: 2026-11-30

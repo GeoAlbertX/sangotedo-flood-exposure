@@ -27,7 +27,7 @@ OUT = ROOT / "results/figures"
 OUT.mkdir(parents=True, exist_ok=True)
 AOI = (3.585, 3.655, 6.445, 6.510)
 CREDIT = ("Sentinel-1 & Sentinel-2: Copernicus/ESA · Roads & facilities: © OpenStreetMap contributors · "
-          "Analysis: Albert Atta Asikpo (2026)")
+          "Analysis: Asikpo A. Albert (2026)")
 
 with rasterio.open(ROOT / "data/gee/sangotedo_s2_background.tif") as r:
     rgb = np.moveaxis(r.read(), 0, -1)

@@ -1,5 +1,5 @@
 // Sangotedo–Ogombo flood exposure, step 3: buildings and people exposed
-// Albert Atta Asikpo, 2026
+// Asikpo A. Albert, 2026
 //
 // Counts buildings (Google Open Buildings v3) and people (GHSL population 2025)
 // in each flood-susceptibility class (step 2) and in radar-flooded areas (step 1).

@@ -1,5 +1,5 @@
 // Sangotedo–Ogombo flood exposure, step 3b: schools and health facilities
-// Albert Atta Asikpo, 2026
+// Asikpo A. Albert, 2026
 //
 // Facilities mapped in OpenStreetMap inside the study box (downloaded 30 Nov 2026
 // with the Overpass API; (c) OpenStreetMap contributors, ODbL). Coverage is poor:

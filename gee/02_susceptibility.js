@@ -1,5 +1,5 @@
 // Sangotedo–Ogombo flood exposure, step 2: flood susceptibility with Random Forest
-// Albert Atta Asikpo, 2026
+// Asikpo A. Albert, 2026
 //
 // Learns from places Sentinel-1 saw flooded in 2 or more of 7 events (step 1)
 // and predicts flood susceptibility across the whole study box, including the

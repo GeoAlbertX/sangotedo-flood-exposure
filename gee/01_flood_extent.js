@@ -1,5 +1,5 @@
 // Sangotedo–Ogombo flood exposure, step 1: flood extent from Sentinel-1 radar
-// Albert Atta Asikpo, 2026
+// Asikpo A. Albert, 2026
 //
 // PART A lists the Sentinel-1 radar images taken 0-3 days after the heaviest
 // Lagos rain days since 2017 (from the CHIRPS record in climate-flood-research).

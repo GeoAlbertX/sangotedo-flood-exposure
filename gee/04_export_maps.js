@@ -1,5 +1,5 @@
 // Sangotedo–Ogombo flood exposure, step 4: export layers as GeoTIFF for maps and road analysis
-// Albert Atta Asikpo, 2026
+// Asikpo A. Albert, 2026
 //
 // Sends three files to a 'sangotedo' folder in Google Drive. Download them into
 // sangotedo-flood-exposure/data/gee/ for the maps, the road check and the report.
